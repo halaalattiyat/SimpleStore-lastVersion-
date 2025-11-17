@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Wireless Headphones",
+    "price": 199.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "High-quality wireless headphones with active noise cancellation, 30-hour battery life, and premium sound quality.",
+    "stock": 45
+  },
+  {
+    "id": 2,
+    "name": "Stainless Steel Watch",
+    "price": 349.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Elegant stainless steel watch with sapphire crystal and water resistance up to 100m.",
+    "stock": 28
+  },
+  {
+    "id": 3,
+    "name": "Wireless Charging Pad",
+    "price": 49.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1591290619058-a2e0b8a34b1f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Fast wireless charging pad compatible with all Qi-enabled devices. Sleek black design.",
+    "stock": 120
+  },
+  {
+    "id": 4,
+    "name": "Portable SSD 1TB",
+    "price": 129.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Ultra-fast portable SSD with 1TB storage. Perfect for photographers and content creators.",
+    "stock": 35
+  },
+  {
+    "id": 5,
+    "name": "Leather Crossbody Bag",
+    "price": 89.99,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Premium leather crossbody bag with adjustable strap and multiple compartments.",
+    "stock": 52
+  },
+  {
+    "id": 6,
+    "name": "Running Sneakers",
+    "price": 119.99,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Comfortable running sneakers with memory foam insole and breathable mesh upper.",
+    "stock": 78
+  },
+  {
+    "id": 7,
+    "name": "Stainless Steel Water Bottle",
+    "price": 34.99,
+    "category": "Lifestyle",
+    "image": "https://images.unsplash.com/photo-1602143407151-7e406dc6ffde?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Insulated water bottle keeps drinks cold for 24 hours or hot for 12 hours. Durable and eco-friendly.",
+    "stock": 150
+  },
+  {
+    "id": 8,
+    "name": "Wireless Bluetooth Speaker",
+    "price": 79.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1589003077984-894e133da26d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Portable Bluetooth speaker with 12-hour battery, 360-degree sound, and waterproof design.",
+    "stock": 64
+  },
+  {
+    "id": 9,
+    "name": "USB-C Cable 2-Pack",
+    "price": 19.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1621973166024-2d1d99f0ae78?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "High-speed USB-C cables (3.3ft each) for fast charging and data transfer.",
+    "stock": 200
+  },
+  {
+    "id": 10,
+    "name": "Mechanical Keyboard",
+    "price": 159.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1587829191301-a96c6fecf535?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "RGB mechanical keyboard with aluminum frame and customizable switches.",
+    "stock": 42
+  },
+  {
+    "id": 11,
+    "name": "Ergonomic Mouse",
+    "price": 44.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Wireless ergonomic mouse designed to reduce wrist strain with precision tracking.",
+    "stock": 88
+  },
+  {
+    "id": 12,
+    "name": "4K Webcam",
+    "price": 169.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1598622388653-88051e0f7ad4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Professional 4K webcam with auto-focus, built-in microphone, and universal mount.",
+    "stock": 26
+  },
+  {
+    "id": 13,
+    "name": "Phone Case (iPhone 15)",
+    "price": 29.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1594042067202-7c7d91c2c8cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Shockproof protective case with premium grip and raised edges for screen protection.",
+    "stock": 160
+  },
+  {
+    "id": 14,
+    "name": "Tempered Glass Screen Protector",
+    "price": 12.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1613141776814-6f3ee31dbf1f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Anti-scratch tempered glass screen protector with easy installation.",
+    "stock": 220
+  },
+  {
+    "id": 15,
+    "name": "Wireless Fast Charger",
+    "price": 39.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1595824009620-38eeec6e2c99?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Fast wireless charger supporting up to 15W output with LED indicator.",
+    "stock": 95
+  },
+  {
+    "id": 16,
+    "name": "Premium AirPods Case",
+    "price": 24.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Protective silicone case with premium finish and carabiner attachment.",
+    "stock": 140
+  },
+  {
+    "id": 17,
+    "name": "USB-C Hub 7-in-1",
+    "price": 54.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Multi-port USB-C hub with HDMI, USB 3.0, SD card reader, and power delivery.",
+    "stock": 38
+  },
+  {
+    "id": 18,
+    "name": "Laptop Stand",
+    "price": 49.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1593638868604-f6e0a23f0b66?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Adjustable aluminum laptop stand with ergonomic design for better posture.",
+    "stock": 73
+  },
+  {
+    "id": 19,
+    "name": "Bluetooth Headphone Stand",
+    "price": 21.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1487216482519-e21cc028cb29?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Stylish headphone stand with cable organizer and non-slip base.",
+    "stock": 110
+  },
+  {
+    "id": 20,
+    "name": "Phone Ring Stand",
+    "price": 14.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1556656793-08538906a9f8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Universal phone ring stand with 360-degree rotation and adhesive backing.",
+    "stock": 185
+  },
+  {
+    "id": 21,
+    "name": "Screen Protector Glass 3-Pack",
+    "price": 21.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Pack of 3 tempered glass screen protectors with installation kit.",
+    "stock": 130
+  },
+  {
+    "id": 22,
+    "name": "Premium Carrying Case",
+    "price": 79.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Hard shell carrying case with foam padding for secure device protection.",
+    "stock": 48
+  },
+  {
+    "id": 23,
+    "name": "Desktop Microphone",
+    "price": 99.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Professional desktop microphone with USB connectivity and pop filter included.",
+    "stock": 32
+  },
+  {
+    "id": 24,
+    "name": "Gaming Mouse Pad",
+    "price": 34.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1619983081563-430f63602796?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Large RGB gaming mouse pad with non-slip base and cable management.",
+    "stock": 89
+  },
+  {
+    "id": 25,
+    "name": "Premium Phone Mount",
+    "price": 24.99,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1605559424843-9e4c3ff86981?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+    "description": "Adjustable phone mount for car dashboards with strong adhesive grip.",
+    "stock": 156
+  }
+]
